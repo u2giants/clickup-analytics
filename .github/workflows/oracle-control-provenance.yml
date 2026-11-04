@@ -7,9 +7,16 @@ concurrency:
   group: oracle-control-provenance
   cancel-in-progress: false
 jobs:
+  route:
+    uses: popcre/ai-devops/.github/workflows/edge-dev3-route.yml@main
+    with:
+      heartbeat: ${{ vars.EDGE_DEV3_RUNNER_HEARTBEAT }}
+      fallback: ubuntu-latest
+
   provenance:
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    if: ${{ !cancelled() && (github.ref == 'refs/heads/main') }}
+    needs: [route]
+    runs-on: ${{ fromJSON(needs.route.outputs.runs_on || '"ubuntu-latest"') }}
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4

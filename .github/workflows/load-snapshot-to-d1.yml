@@ -9,8 +9,16 @@ on:
         default: ''
 
 jobs:
+  route:
+    uses: popcre/ai-devops/.github/workflows/edge-dev3-route.yml@main
+    with:
+      heartbeat: ${{ vars.EDGE_DEV3_RUNNER_HEARTBEAT }}
+      fallback: ubuntu-latest
+
   load:
-    runs-on: ubuntu-latest
+    needs: [route]
+    runs-on: ${{ fromJSON(needs.route.outputs.runs_on || '"ubuntu-latest"') }}
+    if: ${{ !cancelled() }}
     timeout-minutes: 30
     name: Load ClickUp snapshot artifacts into D1
 
