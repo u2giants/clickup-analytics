@@ -3,6 +3,8 @@
 This repository contains ClickUp snapshot, Cloudflare D1, reporting, and webhook
 worker tooling. It is not an application-database repository.
 
+**Ask staff only in a shared group chat (owner rule, 2026-12-22).** An AI never messages a staff member privately. It asks in the Teams group with that person, Albert and Albert's Claude, named `<Name>+Claude+Albert`. This grants no permission to send. [Full rule](https://github.com/popcre/shared-db/blob/main/docs/business-rules/company-operations-and-systems-of-record.md#ops-10-ai-asks-staff-only-in-a-shared-group-chat).
+
 ## Rules
 
 1. GitHub is the source of truth. Commit to `main`; GitHub Actions owns scheduled
