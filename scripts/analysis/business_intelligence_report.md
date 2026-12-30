@@ -289,7 +289,7 @@ The art director approves every licensing sheet before licensor submission. Five
 2. She modifies previously approved artwork at this stage, forcing complete rework on the licensing sheet
 3. She's unfamiliar with some product types and must consult China/sourcing/sales before approving
 4. Creative's color choices don't match her preferences — sent back for rework
-5. Wrong licensor property on packaging (e.g., Mickey and Friends vs. Mickey Mouse) — licensing team catches this after the fact and returns to her
+5. Wrong licensor property on packaging (e.g., DY/MM and Friends vs. DY/MM) — licensing team catches this after the fact and returns to her
 
 **Cost:** Every item in her queue is a blocked SKU. The queue depth is invisible to everyone else.
 **Root cause:** No queue visibility, no SLA clock, no pre-submission validation checklist.
@@ -346,7 +346,7 @@ This is not tracked anywhere today. `[OPEN — ask: Jessica + Art Director]` *Is
 
 **New model:** Designs are first-class entities. A design lives in the **design library** with structured metadata: licensor, licensed property, product type, season eligibility, style guide version, designer, creation date, status (preliminary / art-file-ready / approved / picked / archived). A project references designs. A SKU is a "design × buyer × season" record, not a standalone task.
 
-This eliminates Pain Points 1, 4, and part of 5. Every design ever created — picked or not — lives in the library. Searching for "Disney Mickey Mouse plush, holiday-eligible" returns everything the creative team has ever produced for that combination.
+This eliminates Pain Points 1, 4, and part of 5. Every design ever created — picked or not — lives in the library. Searching for "Disney DY/MM plush, holiday-eligible" returns everything the creative team has ever produced for that combination.
 
 ### Role-scoped stage advancement
 
@@ -404,7 +404,7 @@ The following are places where AI assistance could meaningfully reduce manual wo
 |-------|--------------|-------|
 | Style guide compliance pre-check | Vision model reviews art files against licensor rules before the art director sees them | Catches wrong property, distorted characters, mixed assets — before they waste the art director's time |
 | Licensor revision parsing | NLP parses licensor feedback PDFs/emails → creates structured revision tasks automatically | Eliminates manual transcription of licensor notes into ClickUp |
-| Design library search | Natural language search: "plush, Disney, Winnie the Pooh, spring-eligible" | More useful than tag-based filtering for creative team members |
+| Design library search | Natural language search: "plush, Disney, DY/WP, spring-eligible" | More useful than tag-based filtering for creative team members |
 | Buyer brief briefing | AI generates a one-page creative brief from the project's structured data | Creative designer gets a formatted brief without the PM writing it |
 | Stage duration prediction | ML on historical check-in/check-out data predicts realistic completion dates | SLA estimates become data-driven rather than guessed |
 | Duplicate design detection | Vision model compares new preliminary designs against the design library | Catches accidental near-duplicates before buyer presentation |

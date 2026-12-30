@@ -28,7 +28,7 @@ The company runs **two parallel businesses** that share people and factories but
 | Run by | Jessica (PM) + Liz (Creative Director) | Jen (Creative Director) |
 | Process weight | Heavyweight, many gated stages | Lightweight, fewer stages |
 
-**The licensors (POP only):** Disney, Marvel, Star Wars (LucasFilm), Warner Bros, DC Comics, NBCUniversal, Paramount/Nickelodeon, Peanuts, SEGA, Strawberry Shortcake (WildBrain CPLP), WWE, One Piece (TOEI), Care Bears, Coca-Cola, Sesame Street. Each licensor owns "properties" (e.g., within Disney: "Mickey Mouse," "Mickey and Friends," "Princess Tiana") and publishes **style guides** that dictate how their characters and assets may be used — and *when* (style guides are date-gated to selling seasons).
+**The licensors (POP only):** Disney, Marvel, Star Wars (LucasFilm), Warner Bros, DC Comics, NBCUniversal, Paramount/Nickelodeon, Peanuts, SEGA, Strawberry Shortcake (WildBrain CPLP), WWE, One Piece (TOEI), Care Bears, Coca-Cola, Sesame Street. Each licensor owns "properties" (e.g., within Disney: "DY/MM," "DY/MM and Friends," "DY/PN Tiana") and publishes **style guides** that dictate how their characters and assets may be used — and *when* (style guides are date-gated to selling seasons).
 
 One source of confusion in the old tracking system was that the same words were used loosely for different business objects. In this document:
 
@@ -246,7 +246,7 @@ This is one of the most important distinctions in the business: **canceled**, **
 2. **Late design changes** — Liz sometimes changes artwork she already approved at the presentation stage, which forces the entire licensing sheet to be rebuilt.
 3. **Product-type unfamiliarity** — she sometimes has to consult senior creative, sales, production, or sourcing in China before she can approve a product type, which adds days.
 4. **Color preferences** — colors the creative designer explicitly called out get sent back for her preference.
-5. **Property / packaging mismatch** — the wrong property gets used (e.g., "Mickey and Friends" art on a "Mickey Mouse" submission), and the work is returned until corrected.
+5. **Property / packaging mismatch** — the wrong property gets used (e.g., "DY/MM and Friends" art on a "DY/MM" submission), and the work is returned until corrected.
 
 **3. Capacity and surges.** Jessica's core daily job is allocating limited designers across competing deadlines. Surges break this: a flood of Hobby Lobby picks once outran the creative team's ability to deliver art (worsened by unfamiliar new product types), forcing overtime, pulling creatives off other projects, and sending samples *without* approvals to keep up; a huge Ollies order forced pausing everything else.
 
@@ -377,7 +377,7 @@ The deepest shared modeling lesson is also the same: the business needs to know 
 ## Appendix — Glossary
 
 - **Licensor** — the IP owner (Disney, Marvel, etc.) that must approve licensed designs and samples. POP only.
-- **Property** — a specific franchise/character set within a licensor (e.g., "Mickey Mouse" vs. "Mickey and Friends").
+- **Property** — a specific franchise/character set within a licensor (e.g., "DY/MM" vs. "DY/MM and Friends").
 - **Style guide** — the licensor's rulebook for using its assets, gated to selling seasons by date.
 - **Project / offer** — one offer to one buyer at one retailer for one season (POP); one account-specific body of work (Spruce).
 - **SKU** (POP) — a specific picked product carried through approval and production.

@@ -179,8 +179,8 @@ Products in the system follow a structured SKU code format:
 ```
 [FORMAT][SIZE][LICENSOR-ABBR][PROPERTY-ABBR][MATERIAL-ABBR][##]  [Full description + dimensions]
 ```
-Example: `GFZ80MVAV01 Marvel printed glass Avengers high render group on yellow A logo 8x10"`
-Example: `MTC3ADYPN02 Disney MDF die-cut block Groovy Princess Tiana 3x4"`
+Example: `GFZ80MVAV01 Marvel printed glass MV/AV high render group on yellow A logo 8x10"`
+Example: `MTC3ADYPN02 Disney MDF die-cut block Groovy DY/PN Tiana 3x4"`
 
 ### File storage
 Design files are **not stored in ClickUp**. They live on a Synology NAS server accessible as:
@@ -382,7 +382,7 @@ Key tags and what they represent:
 Recent task comments show:
 - Designers paste **NAS file paths** when work is done: `S:\Coca Cola\27 SS Seasonal Broadcast\27 SS Y2K Overdrive\Y2K Overdrive`
 - Presentations are shared as **PDFs** via ClickUp comments: `BoxLunch_newDevelopments26-v4.pdf`
-- Creative direction happens in comments: *"come up with concepts that make sense.. mickey with glasses on that light up.. or stitch space goggles. Fun newness that will be attractive to a home buyer"*
+- Creative direction happens in comments: *"come up with concepts that make sense.. DY/MM with glasses on that light up.. or stitch space goggles. Fun newness that will be attractive to a home buyer"*
 - `@Elizabeth @Jessica` appear together frequently — Liz is always in the approval loop with Jessica
 - Instructions reference NAS paths by UNC: `\\edgesynology1\files\shared\Sales Sheets...`
 
@@ -417,7 +417,7 @@ Search needed by: license, license property, product type, season.
 2. Liz changes artwork she already approved at the buyer stage — entire LS must be redone
 3. Unfamiliarity with product type forces consultation with senior creative, sales, production, or sourcing
 4. Color preferences — colors approved for the buyer presentation are later rejected at LS stage
-5. License property errors (e.g., Mickey and Friends artwork on a Mickey Mouse submission)
+5. License property errors (e.g., DY/MM and Friends artwork on a DY/MM submission)
 
 **3. Manual stage advancement** (Q13)
 > "I'm the only one who moves certain SKU stages. The creative team should be able to tell me when each art file is ready and include the file path on the server, and I should be able to select multiple SKUs and assign the licensing sheet to a technical designer within the same system."
